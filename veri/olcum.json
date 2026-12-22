@@ -1,0 +1,47 @@
+{
+  "stt": {
+    "whisper-large-v3-turbo": {
+      "vram_gb": 1.85,
+      "cpu_sn": 32.114,
+      "gpu_sn": 0.714
+    },
+    "turkish-stt-66m": {
+      "cpu_sn": 1.0179,
+      "gpu_sn": 1.0179,
+      "vram_gb": 0.1
+    }
+  },
+  "tarih": "2026-12-22 04:40:18",
+  "tts": {
+    "piper": {
+      "cpu_sn": 1.298,
+      "gpu_sn": 1.298,
+      "vram_gb": 0.15
+    },
+    "ema": {
+      "cpu_sn": 1.607,
+      "gpu_sn": 0.536,
+      "vram_gb": 0.07,
+      "gpu_tahmini": true
+    }
+  },
+  "gomme": {
+    "harrier-oss-v1-0.6b": {
+      "cpu_sn": 1.056,
+      "gpu_sn": 0.528,
+      "vram_gb": 0.5,
+      "gpu_tahmini": true
+    },
+    "bilge-embedding-1b": {
+      "cpu_sn": 0.723,
+      "gpu_sn": 0.341,
+      "vram_gb": 1.35,
+      "gpu_tahmini": false
+    }
+  },
+  "llm": {
+    "ttft_sn": 0.35,
+    "toplam_sn": 0.739,
+    "kelime_sn": 6.76
+  }
+}

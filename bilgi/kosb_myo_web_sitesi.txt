@@ -1,0 +1,217 @@
+KAYNAK: NEÜ KOSB MYO web sitesi (erbakan.edu.tr/tr/birim/teknik-bilimler-myo) ve alt sayfaları, 9 Aralık 2026 tarihinde alındı
+KONU: Necmettin Erbakan Üniversitesi Konya Organize Sanayi Bölgesi Meslek Yüksekokulu (KOSB MYO) hakkında genel bilgiler: kuruluş, bölümler ve programlar, yönetim ve personel, iletişim, yaz stajı, işyeri eğitimi, ders programı, sınavlar, komisyonlar, duyurular, haberler ve etkinlikler
+YÖNLENDİRME: KOSB MYO Müdürlüğü, telefon (0332) 325 20 14, e-posta kosbmyo@erbakan.edu.tr ya da yüksekokulun web sitesi
+
+# Biçim: her madde "S:" ile başlayan bir soru ve "C:" ile başlayan bir cevaptan oluşur.
+# Bilgiler web sitesinden 9 Aralık 2026'da alınıp soru-cevap biçiminde yeniden yazıldı.
+# Duyuru, haber, etkinlik, tarih ve kişi bilgileri zamanla değişir; güncel olmayan maddeleri
+# düzeltin ya da silin. Vefat duyuruları ve öğrenci adları bilerek eklenmedi.
+
+# ------------------------------------------------------------------ genel
+# Kaynak: /tr/birim/teknik-bilimler-myo (anasayfa), /sayfa/misyon-vizyon, /sayfa/isyeri-egitimi-hakkinda
+
+S: KOSB MYO nedir, yüksekokulun tam adı ne?
+C: Tam adı Necmettin Erbakan Üniversitesi Konya Organize Sanayi Bölgesi Meslek Yüksekokulu'dur, kısaca KOSB MYO denir. Konya Organize Sanayi Bölgesi (KOS) ile Necmettin Erbakan Üniversitesi arasında imzalanan protokolle kurulmuş bir ön lisans okuludur. Web adresinde ve bazı belgelerde "Teknik Bilimler Meslek Yüksekokulu" ya da "KOS Teknik Bilimler MYO" adıyla da geçer.
+
+S: Yüksekokul ne zaman ve nasıl kuruldu?
+C: Yükseköğretim Genel Kurulunun 30.12.2021 tarihli kararıyla, 2547 sayılı Kanun'un 2880 sayılı Kanunla değişik 7/d-2 maddesi uyarınca kuruldu. Programlara ilk kez öğrenci alınması 21.06.2022 tarihli Yükseköğretim Genel Kurulu toplantısında uygun görüldü ve programlara 20'şer öğrenci alındı.
+
+S: Yüksekokulun eğitim modeli nedir, diğer meslek yüksekokullarından farkı ne?
+C: Öğrenciler, okuldaki teorik ve uygulamalı derslerin yanında, protokol yapılan firmalarda haftanın belirli günlerinde işyeri eğitimi yapar. Böylece teori ile uygulamayı bir arada görerek iş bulma ve sanayiye kazandırılma konusunda avantaj elde etmeleri amaçlanır. Gerekli koşullar sağlanırsa başarılı öğrencilere burs imkânı da olabileceği belirtiliyor.
+
+S: Yüksekokulun misyonu nedir?
+C: Teorik ve uygulamalı eğitimi, protokollü işyerlerindeki işyeri eğitimiyle birleştirerek; yaşam boyu öğrenen, kendini yenileyen, analiz ve sentez yapabilen, yaratıcı, girişimci, sorgulayıcı, etik değerlere sahip ve takım çalışmasına yatkın, toplumun ihtiyaç duyduğu nitelikli insan gücünü yetiştirmek.
+
+S: Yüksekokulun vizyonu nedir?
+C: Değişen sosyo-ekonomik koşullara ve teknolojik gelişmelere uyum sağlayabilen, bölgesel ve ulusal sorunlara duyarlı, bilinçli öğrenciler yetiştirmek; ülkenin nitelikli ara eleman ihtiyacını işyeri eğitimiyle karşılamaya katkı vermek ve üniversite, sanayi ve toplum iş birliğini yenilikçi ve girişimci uygulamalarla artırmak.
+
+# ------------------------------------------------------------------ bölümler ve programlar
+# Kaynak: anasayfa, /bolumler, /sayfa/program-egitim-amaclari, bölüm anasayfaları (tbmyo-...)
+
+S: Yüksekokulda hangi bölümler ve programlar var?
+C: Üç bölüm ve sekiz program var. İstatistik Bölümü: Büyük Veri Analistliği. Elektronik ve Otomasyon Bölümü: Yapay Zeka Operatörlüğü ile Kontrol ve Otomasyon Teknolojisi. Makine ve Metal Teknolojileri Bölümü: Hidrolik ve Pnömatik Teknikerliği, CNC Programlama ve Operatörlüğü, Kaynak Teknolojisi, Döküm ve Endüstriyel Kalıpçılık. Tüm programlar ön lisans (iki yıllık) programdır.
+
+S: Elektronik ve Otomasyon Bölümü hakkında bilgi verir misin?
+C: Bölümde Yapay Zeka Operatörlüğü ile Kontrol ve Otomasyon Teknolojisi olmak üzere iki program var; teorik ve uygulamalı eğitimle sektöre nitelikli teknik eleman yetiştirmeyi hedefliyor. Eğitim haberleşme, bilişim, bilgisayar, elektronik ve otomasyon alanlarında uygulamalı ve laboratuvar destekli. Mezunlar telekomünikasyon, bilişim, elektrik-elektronik, endüstri, enerji sistemleri, kontrol ve otomasyon, yazılım ve bilişim sektörlerinde çalışabilir. Bölüm başkanı Doç. Dr. Nihat Çankaya.
+
+S: Elektronik ve Otomasyon Bölümünden mezun olmak için şartlar neler, mezunlar hangi unvanı alır?
+C: Bölüm sayfasına göre öğrencinin 4 yarıyılda toplam 120 AKTS kredisini tamamlaması, tüm dersleri 4,00 üzerinden en az 2,00 ağırlıklı not ortalamasıyla geçmesi, 30 iş günü stajı başarıyla tamamlaması ve işyeri eğitimi kapsamındaki uygulamalı dersleri tamamlaması gerekir. Bu şartları sağlayanlar ön lisans diploması alır; unvanları Yapay Zeka Operatörü ya da Kontrol ve Otomasyon Teknikeri olur.
+
+S: Kontrol ve Otomasyon Teknolojisi programında neler öğretilir, mezunlar nerede çalışır?
+C: Program, endüstriyel kontrol ve otomasyon sistemlerinin tasarımı, analizi, uygulanması ve yönetimi üzerine ön lisans eğitimi verir. Öğrenciler otomatik kontrol, sensör teknolojisi, haberleşme, bilgisayar teknolojisi, programlama, mekatronik ve robotik konularını öğrenir. Mezunlar üretim tesisleri ve fabrikalar, enerji santralleri, kimya sanayi, gıda sektörü, telekomünikasyon, savunma sanayi, uzay ve havacılık endüstrisinde çalışabilir.
+
+S: Yapay Zeka Operatörlüğü programı nedir, mezunlar ne iş yapar?
+C: Program, yapay zekâ teknolojilerini iş süreçlerine entegre edebilen ve bu sistemlerin sürekli çalışmasını sağlayan bilişim teknisyenleri yetiştirmeyi amaçlar. Odak mühendislik tasarımı değil, mevcut teknolojilerin uygulanması ve sürdürülmesidir: yapay zekâ sistemlerinin kurulumu, veri yönetimi, sistem bakımı, optimizasyon ve büyük veri altyapılarının yönetimi. Mezunlar bilişim teknisyeni, yapay zekâ sistem analisti, yapay zekâ destek uzmanı (veri setlerinin düzenlenmesi, model eğitimi, hata analizi) ve sistem yöneticisi gibi görevlerde, kamu ve özel sektörde çalışabilir.
+
+S: İstatistik Bölümü ve Büyük Veri Analistliği programı hakkında bilgi verir misin?
+C: İstatistik Bölümünde Büyük Veri Analistliği programı var. Bölüm, veri bilimi ve analitiği alanına uzman yetiştirmeyi amaçlıyor; teorik istatistik bilgisini uygulamalı veri analitiği ve iş zekâsıyla birleştiriyor. Öğrenciler Python, R, SQL, veritabanı sistemleri, iş zekâsı araçları, veri madenciliği ve yapay zekâ uygulamalarıyla çalışıyor; KOS içindeki konum sayesinde projeler, laboratuvar uygulamaları ve stajla pratik deneyim kazanıyor. Bölüm başkanı Öğr. Gör. Dr. Ömer Özcan.
+
+S: Büyük Veri Analistliği programının eğitim amaçları neler, mezunlar nerede çalışır?
+C: Program; büyük veri kümelerinin toplanması, temizlenmesi ve depolanması, istatistiksel analiz, makine öğrenmesi ve veri madenciliğiyle veriden anlamlı sonuç çıkarma, sektörde yaygın programlama dilleri, veritabanı ve büyük veri platformlarını kullanma, sonuçları görselleştirerek raporlama ve gerçek iş problemlerine veriye dayalı çözüm üretme becerilerini kazandırmayı amaçlar. Mezunlar veri analitiği ve iş zekâsı birimlerinde; e-ticaret, finans, bankacılık ve sigortacılıkta; yazılım, bilişim ve yapay zekâ firmalarında; savunma, otomotiv ve imalat sanayiinin Ar-Ge ve kalite birimlerinde; kamu kurumlarının istatistik ve planlama birimlerinde; pazarlama ve sosyal medya analizi ajanslarında çalışabilir.
+
+S: Makine ve Metal Teknolojileri Bölümü hakkında bilgi verir misin?
+C: Bölüm, üretim sektörüne nitelikli teknik eleman yetiştirmeyi amaçlar; teori ile uygulamayı birleştirerek teknik bilgi, tasarım ve üretim becerisi kazandırır. Programları: Hidrolik ve Pnömatik Teknikerliği, CNC Programlama ve Operatörlüğü, Döküm, Kaynak Teknolojisi ve Endüstriyel Kalıpçılık. Mezunlar makine üretimi ve bakım-onarım, dökümhaneler, metal işleme ve kaynak, otomotiv, savunma ve havacılık sanayii, üretim ve kalite kontrol birimlerinde çalışabilir. Bölüm başkanı Prof. Dr. Lokman Gemi.
+
+S: CNC Programlama ve Operatörlüğü programında neler öğretilir, mezunlar ne iş yapar?
+C: Program temel imal usulleri, malzeme bilgisi ve teknik resim derslerinin yanında ileri seviye CNC torna ve freze programlama ile operatörlük eğitimi verir. Mezunlar kalıp ve makine tasarımı için 3D modelleme yapabilir, karmaşık parçalar için CAM yazılımlarıyla program hazırlayabilir, tezgâhların proses ayarlarını yapıp üretimi yönetebilir. CNC bölüm sorumlusu, kalite kontrol, proses planlama ve tezgâh teknik servisi gibi pozisyonlarda çalışabilir; Dikey Geçiş Sınavı ile Makine ya da Mekatronik Mühendisliği gibi lisans programlarına geçebilir.
+
+S: Döküm programının amacı nedir, mezunlar hangi sektörlerde çalışır?
+C: Program; döküm sektöründeki ergitme, kalıplama ve döküm ekipmanlarına hâkim, üretimi teknik gerekliliklere uygun yürüten, ölçüm ve kalite kontrolü doğru yapan teknikerler yetiştirmeyi hedefler. Sanayi iş birlikleri, uygulamalı eğitim ve teknik gezilerle desteklenir. Mezunlar makine imalatı, döküm, otomotiv, savunma, gıda ve havacılık gibi sektörlerde çalışabilir.
+
+S: Hidrolik ve Pnömatik Teknikerliği programının amacı nedir?
+C: Kısa vadede mezunların hidrolik ve pnömatik devre bileşenlerini tanıyan, uygun ekipman ve kontrol elemanını seçebilen, temel bakım-onarım yapabilen teknik personel olması hedeflenir. Orta vadede hidrolik-pnömatik bakım teknisyeni, otomasyon destek teknikeri gibi pozisyonlara; uzun vadede ileri hidrolik kumanda, elektro-pnömatik kontrol, PLC tabanlı sistemler ve endüstriyel bakım yönetiminde uzmanlığa ilerlemeleri amaçlanır. İş güvenliği, arıza analizi, sistem tasarımı ve komponent seçimi programın temel konularıdır.
+
+S: Kaynak Teknolojisi programının amacı nedir?
+C: Kısa vadede mezunların farklı malzemeler için uygun kaynak yöntemini, ön hazırlığı ve sarf malzemesini seçebilen, atölye ve sahada kaynak uygulayıcısı ya da yardımcı teknik personel olarak çalışabilen kişiler olması hedeflenir. Orta vadede deneyim ve sertifikalarla uzman kaynakçı, robot kaynak operatörü, kaynak kalite teknikeri gibi pozisyonlara; uzun vadede tahribatsız muayene (NDT) ve EN ISO 9606, EN ISO 14732 gibi uluslararası kaynak sertifikalarıyla uluslararası yeterlilikte kaynak uzmanlığına ilerlemeleri amaçlanır.
+
+S: Endüstriyel Kalıpçılık programı hakkında bilgi var mı?
+C: Endüstriyel Kalıpçılık, Makine ve Metal Teknolojileri Bölümüne bağlı bir programdır. Web sitesinde bu program için ayrıca eğitim amacı metni yer almıyor; 2026-2027 eğitim-öğretim yılı ders planı (müfredatı) Öğrenci menüsündeki "2026-2027 Eğitim-Öğretim Planları" sayfasında yayımlanmış.
+
+S: Mezun olunca lisansa geçiş yapabilir miyim, dikey geçiş var mı?
+C: Bölüm sayfalarına göre mezunlar Dikey Geçiş Sınavı (DGS) ile ilgili mühendislik fakültelerine geçiş yaparak eğitimlerini sürdürebilir. Örneğin CNC Programlama ve Operatörlüğü mezunları için Makine Mühendisliği ya da Mekatronik Mühendisliği örnek olarak veriliyor.
+
+# ------------------------------------------------------------------ yönetim, personel, iletişim
+# Kaynak: /sayfa/mudur, /sayfa/mudur-yardimcisi, /sayfa/mudur-yardimcisi-2, /sayfa/yuksekokul-sekreteri,
+#         /sayfa/idari-personel, /akademik-personeller, /iletisim, /mudure-yaz, /sayfa/birim-danisma-kurulu
+
+S: Yüksekokulun müdürü kim, müdüre nasıl ulaşırım?
+C: Yüksekokul müdürü Prof. Dr. Ahmet Can. E-posta adresi ahmetcan@erbakan.edu.tr, telefonu (0332) 325 20 14, dahili 4901. Web sitesindeki "Yüksekokul Müdürümüze Yaz" formundan da mesaj gönderilebilir.
+
+S: Müdür yardımcıları kimler?
+C: İki müdür yardımcısı var: Öğr. Gör. Esat Kostak (esat.kostak@erbakan.edu.tr, (0332) 325 20 14 dahili 4902) ve Öğr. Gör. Mahmut Sami Alkan (mahmutsami.alkan@erbakan.edu.tr, (0332) 325 20 14 dahili 4925).
+
+S: Yüksekokul sekreteri kim?
+C: Yüksekokul sekreteri Ömer Altay. E-posta adresi omer@erbakan.edu.tr; telefonu sekreter sayfasında 0 332 325 49 04, idari personel sayfasında (0332) 325 20 14 olarak yazıyor.
+
+S: Öğrenci işleri ve diğer idari işler için kime başvurmalıyım?
+C: Öğrenci işleri: Abdullah Özay (aozay@erbakan.edu.tr). Personel işleri, yazı işleri, evrak kayıt ve bölüm sekreterliği: Yaşar Yasemin Yiğit (yyigit@erbakan.edu.tr). Muhasebe-tahakkuk, satın alma ve ayniyat-taşınır: İbrahim Cengiz (ibrahimcengiz@erbakan.edu.tr). Hepsinin telefonu (0332) 325 20 14. İdari personel sayfasında ayrıca Ahmet Yorulmaz (görevi yazmıyor) ile destek personeli Hüseyin Altıntaş ve Hasan Hüseyin Özer yer alıyor.
+
+S: Yüksekokulun adresi, telefonu ve e-posta adresi nedir? Okul nerede?
+C: Adres: Büyükkayacık OSB Mahallesi, 103. Cadde, No: 4, 42280 Selçuklu / Konya, yani Konya Organize Sanayi Bölgesi içinde. Telefon: (0332) 325 20 14. E-posta: kosbmyo@erbakan.edu.tr. İletişim sayfasında harita ve bir iletişim formu (ad soyad, e-posta, telefon, mesaj) da var. Üniversite rektörlüğü ise ayrı bir adreste: Yaka Mah. Yeni Meram Cad. Kasım Halife Sok. No: 11/1, 42090 Meram / Konya, santral 0332 221 05 00.
+
+S: Müdüre istek, öneri ya da şikâyet nasıl iletilir?
+C: Web sitesindeki "Yüksekokul Müdürümüze Yaz" formu kullanılır. Formda ad soyad, e-posta, telefon, kimlik doğrulaması için T.C. kimlik numarası ve doğum tarihi (sayfada bunların kaydedilmediği belirtiliyor), konu (istek, öneri, şikâyet ya da teşekkür) ve mesaj istenir; ayrıca KVKK bilgilendirmesinin onaylanması ve güvenlik doğrulaması gerekir.
+
+S: Bölüm başkanları kimler?
+C: Elektronik ve Otomasyon Bölümü: Doç. Dr. Nihat Çankaya. İstatistik Bölümü: Öğr. Gör. Dr. Ömer Özcan. Makine ve Metal Teknolojileri Bölümü: Prof. Dr. Lokman Gemi. Akademik personel sayfasında ayrıca "Bilgisayar Teknolojileri Bölümü" başlığı altında Prof. Dr. Ahmet Can bölüm başkanı olarak görünüyor.
+
+S: Yüksekokulda hangi öğretim elemanları var, akademik personel kimler?
+C: Elektronik ve Otomasyon Bölümü: Doç. Dr. Nihat Çankaya, Öğr. Gör. Fatih Kamil Koçak, Öğr. Gör. Dr. Hasan Hüseyin Taşer, Öğr. Gör. Muhammet Emre Irmak. İstatistik Bölümü: Öğr. Gör. Dr. Ömer Özcan, Öğr. Gör. Abdülsamet Aça, Öğr. Gör. Raife Canlar Durmaz. Makine ve Metal Teknolojileri Bölümü: Prof. Dr. Lokman Gemi, Dr. Öğr. Üyesi Onur Gök, Öğr. Gör. Esat Kostak, Öğr. Gör. Mahmut Sami Alkan. Müdür Prof. Dr. Ahmet Can da akademik personel listesinde yer alıyor.
+
+S: Birim danışma kurulunda kimler var?
+C: Birim danışma kurulu üyeleri: Prof. Dr. Ercan Candan, Prof. Dr. Yunus Türen ve Doç. Dr. Mehmet Okan Erdal.
+
+# ------------------------------------------------------------------ komisyonlar ve kalite
+# Kaynak: /sayfa/komisyonlar, /sayfa/birim-teskilat-semasi, /sayfa/personel-gorev-tanimlari, /sayfa/is-akis-semalari,
+#         faaliyet raporu sayfaları. Komisyon tablosunda bir öğrenci temsilcisinin adı var; buraya adı yazılmadı.
+
+S: Staj komisyonunda kimler var?
+C: Yüksekokul müdürlüğünün 10.03.2025 tarihli ve 2025/03 sayılı kararıyla belirlenen staj komisyonu bölüm bazındadır. Elektronik ve Otomasyon için: Doç. Dr. Nihat Çankaya (bölüm başkanı), Prof. Dr. Yunus Türen ve Doç. Dr. Mehmet Okan Erdal. Makine ve Metal Teknolojileri için: Prof. Dr. Lokman Gemi (bölüm başkanı), Öğr. Gör. Mahmut Sami Alkan ve Öğr. Gör. Esat Kostak. Sitedeki tabloda İstatistik Bölümü için ayrı bir staj komisyonu sütunu yok.
+
+S: Yüksekokulda hangi komisyonlar var, üyeleri kimler?
+C: 10.03.2025 tarihli 2025/03 sayılı kararla belirlenen komisyonlar: Staj Komisyonu (bölüm bazında). Etik Kurul Komisyonu: Prof. Dr. Ahmet Can, Prof. Dr. Yunus Türen, Prof. Dr. Lokman Gemi. Kalite Komisyonu: Doç. Dr. Mehmet Okan Erdal, Prof. Dr. Lokman Gemi, Öğr. Gör. Esat Kostak ve bir öğrenci temsilcisi. Kariyer Planlama Komisyonu: Prof. Dr. Yunus Türen, Prof. Dr. Ahmet Can, Prof. Dr. Lokman Gemi. Disiplin Komisyonu: Prof. Dr. Yunus Türen, Doç. Dr. Nihat Çankaya, Doç. Dr. Mehmet Okan Erdal. Bologna Süreci ve Akreditasyon Komisyonu: Doç. Dr. Nihat Çankaya, Doç. Dr. Mehmet Okan Erdal, Öğr. Gör. Mahmut Sami Alkan.
+
+S: Kalite menüsünde hangi belgeler var? Faaliyet raporu, iş akış şeması, görev tanımları nerede?
+C: Web sitesinin Kalite menüsünde personel görev tanımları (müdür, özel kalem, müdür yardımcısı, yüksekokul sekreteri, yüksekokul yönetim kurulu, yüksekokul kurulu, bölüm başkanı, personel-yazı işleri, tahakkuk, satın alma-ayniyat, bölüm sekreteri, öğrenci işleri, evrak kayıt, hizmetli) ve organizasyon şeması; 2024 ve 2025 yılı birim faaliyet raporları ile 2025 yılı birim faaliyet planı; birim danışma kurulu; komisyonlar ve 15 iş akış şeması (kurul seçimleri, atamalar, izin, maaş, ek ders, taşınır, ara sınav, yarıyıl sonu, bütünleme, tek ders sınavı, staj ve mezuniyet işlemleri) bulunur. Birim teşkilat şeması Yüksekokulumuz menüsündedir. 2023 faaliyet raporu bağlantısı 9 Aralık 2026'da açılmıyordu.
+
+# ------------------------------------------------------------------ yaz stajı
+# Kaynak: /sayfa/staj-hakkinda (2025-2026 eğitim-öğretim yılı yaz stajı bilgileri)
+# Not: sitede "Cumartesi günü çalışanlar (22 Haziran 2025 - 27 Temmuz 2026)" yazıyor; başlangıç yılı
+# büyük olasılıkla yazım hatası olduğu için aşağıda 2026 olarak yazıldı.
+
+S: Yaz stajı zorunlu mu, kaç gün sürüyor?
+C: Evet. Staj dersinden sorumlu öğrencilerin mezuniyet şartını tamamlamak için 30 iş günü zorunlu yaz stajı yapması gerekir. Staj, kendi alanında olmak koşuluyla istenilen ilde yapılabilir; staj yapılacak firmada mutlaka bir mühendis ya da teknik öğretmen bulunmalıdır.
+
+S: Staj ile işyeri eğitimi aynı şey mi?
+C: Hayır, web sitesinde ikisi ayrı süreçler olarak anlatılıyor. Yaz stajı 30 iş günü süren ve mezuniyet için zorunlu olan bir stajdır; başvurusu ve belgeleri staj komisyonuna teslim edilir. İşyeri eğitimi ise öğrenim süresi içinde, 3. ve 4. yarıyıllarda haftanın 3-4 günü protokollü firmalarda yapılan eğitimdir. Elektronik ve Otomasyon Bölümünün mezuniyet şartlarında da ikisi ayrı ayrı sayılıyor.
+
+S: Yaz stajı başvurusu nasıl yapılır, hangi belgeler gerekir, son tarih ne?
+C: Öğrenci staj yapacağı işyerini belirledikten sonra üç belgeyi tamamlar: Ek-1 Stajyer Beyan ve Taahhütname Formu (öğrenci doldurur, danışmanına teslim eder), Ek-2 İşyeri Bildirim Formu (işyeri yetkilisi ve öğrenci doldurup onaylar) ve Ek-3 Yaz Stajı Başvuru Formu (öğrenci ve işyeri doldurur, danışmana ya da staj komisyonuna teslim edilir). 2026 yaz stajı için son teslim tarihi 1 Mayıs 2026 idi. Bu tarihten sonra SGK girişi yapılamayacağı için geç başvurular kabul edilmez. Formlar "Staj Hakkında" sayfasından indirilir.
+
+S: Staj sırasında hangi belgeleri doldurmam gerekiyor?
+C: Staj süresince Ek-4 Staj Uygulama Devam Çizelgesi her gün işyeri yetkilisine imzalatılır ve Ek-6 Staj Uygulama Dosyasına her gün yapılan işler ayrıntılı olarak yazılır. Bu formlar staj boyunca eksiksiz doldurulup staj bitince teslim edilir. Eksik ya da hatalı formlar teslim edilmemiş sayılır.
+
+S: Staj bitince neler teslim edilir, staj nasıl değerlendirilir?
+C: Staj bitince Ek-5 İşyeri Değerlendirme Formu (işyeri yetkilisi doldurur, kapalı zarfta ya da doğrudan okula teslim edilir), Ek-6 Staj Uygulama Dosyası ve Ek-7 Öğrenci Memnuniyet Anketi staj komisyonuna teslim edilir; belgeler ayrıca UZEM'deki staj dersi bölümüne de yüklenir. 2026 yaz stajı için komisyon değerlendirme tarihi 22 Eylül 2026 idi; değerlendirme saati sitedeki duyurularda paylaşılır. Bütün derslerini tamamlamış, yalnızca yaz stajı kalan öğrenciler stajı bitirince belgelerini en kısa sürede teslim edebilir.
+
+S: Yaz stajı hangi tarihler arasında yapılıyor, cumartesi çalışırsam ne değişir?
+C: Staj 30 iş günüdür ve cumartesi çalışılıp çalışılmamasına göre bitiş tarihi değişir. 2026 yaz stajı için formlara cumartesi çalışmayanlar 22 Haziran – 3 Ağustos 2026, cumartesi çalışanlar 22 Haziran – 27 Temmuz 2026 tarihlerini yazmalıydı. Sitede ayrıca "2025-2026 Eğitim-Öğretim Yılı Yaz Stajı Planı" belgesi var.
+
+# ------------------------------------------------------------------ işyeri eğitimi
+# Kaynak: /sayfa/isyeri-egitimi-hakkinda
+
+S: İşyeri eğitimi hangi yarıyıllarda, haftanın kaç günü yapılıyor?
+C: Eğitim-öğretim planına göre 1. ve 2. yarıyılda öğrenciler haftanın 5 günü okulda teorik eğitim alır. 3. yarıyılda 2 gün okulda teorik eğitim ve 3 gün tam zamanlı işyeri eğitimi, 4. yarıyılda 1 gün okulda teorik eğitim ve 4 gün tam zamanlı işyeri eğitimi yapılır. Vize (ara sınav) haftasına denk gelen günlerde işyeri eğitimi uygulanmaz.
+
+S: 2026-2027 güz dönemi işyeri eğitimi ne zaman başlıyor ve bitiyor, bilgi formu ne zaman teslim edilir?
+C: 2026-2027 güz dönemi işyeri eğitimi 16.09.2026'da başlayıp 31.12.2026'da bitiyor. Öğrenciler "İşyeri Eğitimi Bilgi Formu"nu doldurup anlaştıkları firmaya imza ve kaşe ile onaylatarak en geç 7 Eylül 2026'ya kadar bölümlerine teslim etmeliydi. Sayfada ayrıca doldurulması istenen bir Google Form bağlantısı var.
+
+S: İşyeri eğitimi için hangi formlar ve belgeler var?
+C: "İşyeri Eğitimi Hakkında" sayfasında şunlar indirilebilir: Meslek Yüksekokulu İşyeri Eğitimi Yönergesi, İşyeri Eğitimi Bilgi Formu (2026-2027 güz), İşyeri Değerlendirme Formu, 14 haftalık İME uygulama planı (işyerinin sorumluluğunda), İME öğrenme kazanımı takip formu (işyerindeki eğitici personel, yani mentor için), İşyeri Eğitimi Uygulama Dosyası, iki devam çizelgesi (vizeye kadar Eylül-Ekim, vize sonrası Kasım-Aralık), öğrenci memnuniyet anketi, öğrencinin doldurduğu işletme geri bildirim formu ve öğrenciler için sıkça sorulan sorular broşürü. Bilgi formu dışındaki formlar işyeri eğitimi süresince doldurulur.
+
+# ------------------------------------------------------------------ ders programı, müfredat, öğrenci işleri
+# Kaynak: /sayfa/ders-programi-guncel, eğitim-öğretim planları sayfaları, /sayfa/bilgi-paketi, /sayfa/ogrenci-formlar,
+#         duyurular (UZEM, ders programı)
+
+S: Ders programına nereden ulaşabilirim?
+C: Web sitesindeki Öğrenci menüsünden "Ders Programı" sayfasına girilir. 2026-2027 güz yarıyılı ders programları bölüm bazında PDF olarak yayımlanmış: Makine ve Metal Teknolojileri, Elektronik ve Otomasyon ve İstatistik (Büyük Veri) bölümleri için ayrı dosyalar var. Haftalık ders programları 27 Ağustos 2026 tarihli duyuruyla da ilan edilmişti.
+
+S: Ders programında derslik yerine UZEM yazıyor, bu ne demek?
+C: Ders programının derslik sütununda sınıf yerine "UZEM" (Uzaktan Eğitim Uygulama ve Araştırma Merkezi) yazan dersler okulda yüz yüze yapılmaz. Bu dersler programda yazan gün ve saatte tamamen çevrimiçi işlenir; canlı derslere ve ders materyallerine uzem.erbakan.edu.tr adresinden girilir. Mağdur olmamak için ders saatlerine ve çevrimiçi katılıma dikkat edilmesi isteniyor.
+
+S: Müfredata, ders planlarına ve ders içeriklerine nereden bakabilirim?
+C: Öğrenci menüsünde her yılın eğitim-öğretim planları sayfası var. 2026-2027 sayfasında sekiz programın da ders planı (müfredatı) PDF olarak yayımlanmış; 2025-2026 sayfasında Endüstriyel Kalıpçılık dışındaki programlar, 2024-2025 sayfasında 2024 girişliler için Döküm, Kaynak, CNC ve Kontrol-Otomasyon planları var. Güncel ders içerikleri ve ders bilgi paketleri üniversitenin Bologna sayfasında (obs.erbakan.edu.tr, Akademik Birimler, Önlisans, Konya Organize Sanayi Bölgesi Meslek Yüksekokulu) yer alıyor; Akademik menüsündeki "Bilgi Paketi" sayfası her programın paketine bağlantı verir.
+
+S: Dilekçe ve öğrenci formlarını nereden bulurum?
+C: Öğrenci menüsündeki "Öğrenci Formlar" sayfası, üniversite Öğrenci İşleri Daire Başkanlığının ortak dilekçe ve formlar sayfasına yönlendirir. Staj ve işyeri eğitimi formları ise kendi sayfalarında, mazeret sınavı dilekçesi de ilgili duyuruda yer alır.
+
+S: Akademik takvim, öğrenci bilgi sistemi (OBS), UZEM ve kütüphaneye nereden ulaşırım?
+C: Akademik takvim: erbakan.edu.tr/tr/akademik-takvim. Öğrenci Bilgi Sistemi: obs.erbakan.edu.tr. Uzaktan eğitim: uzem.erbakan.edu.tr. Kampüs kart: kampuskart.erbakan.edu.tr. Kütüphane katalog taraması ve e-kütüphane bağlantıları da yüksekokulun web sitesinde yer alır.
+
+# ------------------------------------------------------------------ sınavlar
+# Kaynak: duyurular (29157 mazeret, 29005 vize takvimi, tek ders ve final duyuruları)
+
+S: 2026-2027 güz dönemi ara sınav (vize) takvimi nerede?
+C: 23 Ekim 2026 tarihli duyuruda 2026-2027 güz vize sınav takvimleri bölüm bazında PDF olarak yayımlandı: Makine ve Metal Teknolojileri, Elektronik ve Otomasyon ve İstatistik (Büyük Veri Analistliği) bölümleri için ayrı takvimler var. Sınavların gün ve saatleri bu dosyalardadır; duyurunun metninde yazmıyor.
+
+S: Ara sınava (vizeye) giremedim, mazeret sınavı var mı, nasıl başvurulur?
+C: 2026-2027 güz yarıyılı için, ara sınavlara girme hakkı olup haklı ve geçerli mazereti yönetim kurulunca kabul edilen öğrencilere mazeret sınavları 16-20 Kasım 2026 tarihlerinde yapıldı; başvurular 10-12 Kasım 2026 arasında alındı. Başvuru yalnızca çevrimiçi olarak talep.erbakan.edu.tr adresinden yapılır; talebe dilekçe ve mazereti gösteren resmî belge eklenir, sonuç da aynı sistemden bildirilir. Ortak zorunlu derslerin (Atatürk İlkeleri ve İnkılap Tarihi, Türk Dili, Yabancı Dil) mazeret sınavı takvimi koordinatörlükçe belirlenip ayrıca duyurulur.
+
+S: Mazeret sınavı kuralları neler, raporluyken sınava girebilir miyim?
+C: Yönetmeliğe göre mazeret sınav hakkı yalnızca ara sınavlar için verilir; final ve diğer sınavlar için mazeret sınavı yoktur. Mazeret, bitiş tarihinden itibaren en geç 5 iş günü içinde belgeyle birlikte müdürlüğe yazılı olarak bildirilmelidir; bu sürede bildirilmeyen mazeret kabul edilmez. Mazeret sınavları genel sınavlardan en geç bir hafta önce tamamlanır. Öğrenci raporlu olduğu süre içinde sınava giremez; girerse sınavı geçersiz sayılır.
+
+S: Final, bütünleme ve tek ders sınavı duyuruları nerede?
+C: Sınav takvimleri yüksekokulun Duyurular sayfasında yayımlanır. Son yayımlananlar: 2025-2026 güz final ve bütünleme takvimi (24 Aralık 2025), güz dönemi tek ders sınavı (29 Ocak 2026), bahar final ve bütünleme takvimi (20 Mayıs 2026), bahar tek ders sınavı ile azami süresi dolan öğrenciler için ek sınav duyurusu (9 Haziran 2026) ve tek ders sınavı öğrenci listesi (7 Temmuz 2026). 9 Aralık 2026 itibarıyla 2026-2027 güz final takvimi sitede henüz duyurulmamıştı.
+
+# ------------------------------------------------------------------ duyurular
+# Kaynak: /duyurular (1. sayfa, 9 Aralık 2026). Vefat duyuruları eklenmedi.
+
+S: Yüksekokulun son duyuruları neler?
+C: 9 Aralık 2026 itibarıyla son duyurular: 6 Kasım 2026, 2026-2027 güz yarıyılı ara sınav mazeret sınavı; 23 Ekim 2026, güz vize sınav takvimi; 11 Eylül 2026, 1. sınıf öğrencilerine UZEM dersleri hakkında duyuru; 10 Eylül 2026, çift anadal sonuçları; 27 Ağustos 2026, güz yarıyılı ders programı; 21 Ağustos 2026, Ek Madde-1 yatay geçiş sonuçları; 18 Ağustos 2026, YKS ile yerleşen öğrencilere duyuru; 17 Ağustos 2026, 7592 sayılı Kanunla düzenlenen öğrenci affı; 31 Temmuz 2026, kurumlar arası yatay geçiş sonuçları.
+
+S: Öğrenci affı (7592 sayılı kanun) hakkında ne duyuruldu?
+C: 17 Ağustos 2026 tarihli duyuruya göre 09.08.2026 tarihli Resmî Gazete'de yayımlanan 7592 sayılı Kanun ile 2547 sayılı Kanuna Geçici 85. madde eklendi. Yükseköğretim Genel Kurulunun 12.08.2026'da kabul ettiği uygulama ilkeleri kapsamında üniversitenin ön lisans, lisans ve lisansüstü programlarına başvurular ve kesin kayıtlar çevrimiçi yapılır. Ayrıntılar Öğrenci İşleri Daire Başkanlığının duyurusundadır.
+
+S: Yatay geçiş ve çift anadal sonuçları nereden öğrenilir?
+C: 2026-2027 güz yarıyılı için kurumlar arası yatay geçiş sonuçları 31 Temmuz 2026'da, Ek Madde-1 yatay geçiş sonuçları 21 Ağustos 2026'da, çift anadal sonuçları 10 Eylül 2026'da yüksekokulun Duyurular sayfasında açıklandı. Çift anadal sonuçları Kişisel Verileri Koruma Kurumunun ilke kararı doğrultusunda yayımlandı; sonuçlar duyurudaki sonuç öğrenme adresinden ve kılavuzla öğreniliyor, istenen belgeler de duyuruda yer alıyor.
+
+# ------------------------------------------------------------------ haberler ve iş birlikleri
+# Kaynak: /haberler (1. sayfa, 9 Aralık 2026)
+
+S: Yüksekokuldan son haberler neler?
+C: Kasım 2026 haberleri: 27 Kasım, İstatistik Bölümü öğrencilerinin TÜİK Konya Bölge Müdürlüğüne teknik ziyareti; 26 Kasım, Tarım Kredi Kooperatifleri Konya Bölge Müdürlüğü ve Bereket Sigorta temsilcilerinin ziyareti; 24 Kasım, iş sağlığı ve güvenliği eğitimi ve yangın tatbikatı; 23 Kasım, "Atık Metalden Sanata" öğrenci tasarım yarışması; 18 Kasım, YÖK-TOBB Yürütme Kurulu üyesi Ömer Faruk İyibildiren ile üniversite Genel Sekreteri Rahim Çimen'in ziyareti; 16 Kasım, Karabük Üniversitesi akademisyen ve öğrencilerinin ziyareti ile Zeplin Traffic Safety Solutions ve Yumak Air Brake Systems temsilcilerinin ziyareti; 9 Kasım, TÜBİTAK BİGG Yatırım Programı bilgilendirme etkinliği.
+
+S: Ekim 2026'da yüksekokulda neler oldu?
+C: Ekim 2026 haberleri: 27 Ekim, "Günlük Hayatta Yapay Zekâ" semineri ve PostgreSQL tabanlı e-ticaret uygulamasıyla veritabanı eğitimi vaka analizi; 26 Ekim, öğretim elemanlarının NEÜ BİTAM'a iş birliği ziyareti ve INEPOL 2026 kongresine katılımı; 23 Ekim, yüksekokul yönetiminin Akko Makina ve ASELSAN Konya'ya işyeri eğitimi ziyaretleri; 20 Ekim, "Yeşil Sanayi Buluşmaları Konya" programı; 19 Ekim, güz yarıyılı akademik kurul toplantısı; 15 Ekim, Ankara Tecus CNC Teknolojileri'ne iş birliği ve atölye desteği ziyareti; 7 Ekim, öğrencilerin "Otomasyonda Daha Fazlası Mümkün" çalıştayına katılımı; 1 Ekim, CNC öğrencilerinin YUMAK Otomotiv'e teknik gezisi.
+
+S: Yüksekokul hangi firmalarla iş birliği yapıyor, hangi firmalar ziyaret edildi?
+C: Haberlere göre 23 Eylül 2026'da Ekerler firmasıyla iş birliği protokolü imzalandı. İşyeri eğitimi kapsamında Akko Makina ve ASELSAN Konya ziyaret edildi; Ankara Tecus CNC Teknolojileri ile eğitimde iş birliği ve atölye desteği görüşüldü; CNC öğrencileri YUMAK Otomotiv'e teknik gezi yaptı. Zeplin Traffic Safety Solutions, Yumak Air Brake Systems, Tarım Kredi Kooperatifleri ve Bereket Sigorta temsilcileri yüksekokulu ziyaret etti. Yüksekokul genel olarak Konya Organize Sanayi Bölgesi ile yapılan protokol kapsamındaki firmalarla çalışır.
+
+# ------------------------------------------------------------------ etkinlikler
+# Kaynak: /etkinlikler (9 Aralık 2026)
+
+S: Yaklaşan ya da son etkinlikler neler, konferans salonu nerede?
+C: Birçok etkinlik yüksekokuldaki Şehit Muharrem Can Konferans Salonunda yapılıyor. Son etkinlikler: 10 Aralık 2026 saat 14.00, "İnsan Haklarının Genel Çerçevesi ve Ulusal Hukuk Düzeninde Başvuru Yolları"; 24 Kasım 2026 saat 14.30, iş sağlığı ve güvenliği eğitimi ve yangın tatbikatı; 9 Kasım 2026 saat 10.00, TÜBİTAK BİGG 1812 bilgilendirme etkinliği; 27 Ekim 2026, "Günlük Hayatta Yapay Zeka"; 20 Ekim 2026, "Yeşil Sanayi Buluşmaları".
+
+S: Mezuniyet töreni ne zaman yapıldı, geçmiş etkinlikler neler?
+C: 2026 mezuniyet töreni 5 Haziran 2026 saat 14.00'te yüksekokulun konferans salonunda yapıldı; davet duyurusu 16 Mayıs 2026'da yayımlanmıştı. 2023-2024 mezuniyet töreni ise 4 Haziran 2024'te Mühendislik Fakültesi Konferans Salonunda yapılmıştı. Diğer geçmiş etkinlikler: 15 Nisan 2026, Savunma Sanayi Temalı Mesleki Eğitim Çalıştayı; 6 Kasım 2025, "Kaynak Teknolojilerinde Güncel Yaklaşımlar"; 6 Mart 2025, sanayide sıfır atık ve iş sağlığı ve güvenliği semineri.

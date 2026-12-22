@@ -1,0 +1,230 @@
+{
+  "tarih": "2026-12-22 04:18:49",
+  "gomme": {
+    "harrier-oss-v1-0.6b (cpu)": {
+      "yukleme_sn": 8.63,
+      "indeks_sn": 277.21,
+      "sorgu_ms": 1056.4,
+      "boyut": 1024,
+      "recall_1": 1.0,
+      "recall_3": 1.0,
+      "mrr": 1.0,
+      "ort_ilgili": 0.639,
+      "ort_gurultu": 0.477,
+      "ayirim": 0.162
+    },
+    "bilge-embedding-1b (cpu)": {
+      "yukleme_sn": 18.69,
+      "indeks_sn": 58.39,
+      "sorgu_ms": 722.7,
+      "boyut": 2048,
+      "recall_1": 0.875,
+      "recall_3": 1.0,
+      "mrr": 0.917,
+      "ort_ilgili": 0.54,
+      "ort_gurultu": 0.174,
+      "ayirim": 0.366
+    },
+    "bilge-embedding-1b (gpu)": {
+      "yukleme_sn": 10.29,
+      "indeks_sn": 2.35,
+      "sorgu_ms": 340.8,
+      "boyut": 2048,
+      "recall_1": 0.875,
+      "recall_3": 1.0,
+      "mrr": 0.917,
+      "ort_ilgili": 0.539,
+      "ort_gurultu": 0.174,
+      "ayirim": 0.366
+    }
+  },
+  "llm_qwen": {
+    "Qwen3.5-4B (GPU, 4K, q8_0)": {
+      "yukleme_sn": 38.33,
+      "vram_mb": 4917,
+      "vram_delta_mb": 2889,
+      "ort_ttft_sn": 1.2,
+      "ort_tps": 19.8,
+      "testler": [
+        {
+          "test": "kisa_selam",
+          "ttft_sn": 3.09,
+          "toplam_sn": 8.08,
+          "tps": 25.1,
+          "cevap": "Merhaba! Ben Qwen3.5, Alibaba Cloud tarafından geliştirilmiş gelişmiş bir yapay zeka asistanıyım.\n\nSana şu alanlarda yardımcı olabilirim:\n*   **Karmaşık Soruları Çözme:** Matematik, mantık ve kodlama gibi teknik konulard"
+        },
+        {
+          "test": "rag_turkce",
+          "ttft_sn": 0.68,
+          "toplam_sn": 1.96,
+          "tps": 18.4,
+          "cevap": "3308 sayılı kanun kapsamında, stajda (mesleki eğitimde) en az asgari ücretin %30'u ödenir."
+        },
+        {
+          "test": "mantik",
+          "ttft_sn": 0.44,
+          "toplam_sn": 1.98,
+          "tps": 13.1,
+          "cevap": "12 kız + 8 erkek = 20 öğrenci.\n20'nin dörtte biri: 20 ÷ 4 = 5.\n\n**5 öğrenci**"
+        },
+        {
+          "test": "dil_bilgisi",
+          "ttft_sn": 0.57,
+          "toplam_sn": 1.68,
+          "tps": 22.5,
+          "cevap": "Yarın ödevimi hocaya göndereceğim; ancak teslim süresinin biraz geç kalabileceğim ihtimali var."
+        }
+      ]
+    },
+    "Qwen3.5-4B (GPU, 8K, q8_0)": {
+      "yukleme_sn": 13.91,
+      "vram_mb": 5057,
+      "vram_delta_mb": 3029,
+      "ort_ttft_sn": 0.53,
+      "ort_tps": 20.8,
+      "testler": [
+        {
+          "test": "kisa_selam",
+          "ttft_sn": 0.89,
+          "toplam_sn": 5.88,
+          "tps": 21.6,
+          "cevap": "Merhaba! Ben **Qwen3.5**, büyük dil modeli olarak senin için:\n\n- **Karmaşık soruları adım adım çözerim** (matematik, mantık, kodlama).\n- **Dokümanları analiz eder, özet çıkarır veya çevirir**.\n- **Yaratıcı içerik üretir*"
+        },
+        {
+          "test": "rag_turkce",
+          "ttft_sn": 0.42,
+          "toplam_sn": 2.18,
+          "tps": 22.0,
+          "cevap": "Stajyerler için ücret ödeme zorunluluğu yoktur; ancak mesleki eğitim görenler için 3308 sayılı Kanun gereği en az asgari ücretin %30'u ödenmelidir."
+        },
+        {
+          "test": "mantik",
+          "ttft_sn": 0.47,
+          "toplam_sn": 2.1,
+          "tps": 13.6,
+          "cevap": "12 + 8 = 20 öğrenci var.\n20'nin dörtte biri: 20 ÷ 4 = 5.\n\n**5 öğrenci gözlüklüdür.**"
+        },
+        {
+          "test": "dil_bilgisi",
+          "ttft_sn": 0.35,
+          "toplam_sn": 1.16,
+          "tps": 25.8,
+          "cevap": "Ödevimi yarın hocamla paylaşacağım; ancak teslim süresini biraz geç geçebiliriz."
+        }
+      ]
+    }
+  },
+  "llm_bilge": {
+    "Bilge-9B-Talimat (Hibrit ngl=22, 4K, q8_0)": {
+      "yukleme_sn": 25.32,
+      "vram_mb": 4977,
+      "vram_delta_mb": 3230,
+      "ort_ttft_sn": 1.32,
+      "ort_tps": 4.1,
+      "testler": [
+        {
+          "test": "kisa_selam",
+          "ttft_sn": 0.9,
+          "toplam_sn": 6.22,
+          "tps": 6.1,
+          "cevap": "Ben bir yapay zeka asistanıyım; metin yazma, çeviri, özetleme, fikir üretme ve genel bilgi konularında yardımcı olabilirim."
+        },
+        {
+          "test": "rag_turkce",
+          "ttft_sn": 0.72,
+          "toplam_sn": 28.32,
+          "tps": 3.8,
+          "cevap": "Stajda ne kadar maaş alacağını kesin olarak söyleyemem; bu, staj yaptığın işletmenin türüne, sektörüne ve varsa özel anlaşmasına göre değişir. Ancak genel kural olarak 3308 sayılı kanun kapsamında işletmede mesleki eğitim gören öğrencilere en az asgari ücretin"
+        },
+        {
+          "test": "mantik",
+          "ttft_sn": 0.89,
+          "toplam_sn": 1.23,
+          "tps": 2.9,
+          "cevap": "6"
+        },
+        {
+          "test": "dil_bilgisi",
+          "ttft_sn": 2.77,
+          "toplam_sn": 7.8,
+          "tps": 3.8,
+          "cevap": "Yarın ödevi hocaya ileteceğim; ancak teslimde biraz gecikme yaşanabilir."
+        }
+      ]
+    },
+    "Bilge-9B-Talimat (Hibrit ngl=16, 4K, q8_0)": {
+      "yukleme_sn": 11.45,
+      "vram_mb": 4393,
+      "vram_delta_mb": 2646,
+      "ort_ttft_sn": 1.14,
+      "ort_tps": 3.3,
+      "testler": [
+        {
+          "test": "kisa_selam",
+          "ttft_sn": 0.52,
+          "toplam_sn": 11.99,
+          "tps": 2.7,
+          "cevap": "Ben bir yapay zeka asistanıyım; metin yazma, özetleme, çeviri ve fikir üretme gibi işlerde sana yardımcı olabilirim."
+        },
+        {
+          "test": "rag_turkce",
+          "ttft_sn": 0.85,
+          "toplam_sn": 22.11,
+          "tps": 3.3,
+          "cevap": "Stajda ne kadar maaş alacağını kesin olarak söyleyemem; bu, staj yaptığın işletmenin türüne, sektörüne ve varsa toplu iş sözleşmesine göre değişir. Kesin bilgi için staj yapacağın işletmenin insan kaynakları birimine veya bağlı olduğun meslek odasına danışabil"
+        },
+        {
+          "test": "mantik",
+          "ttft_sn": 0.55,
+          "toplam_sn": 0.85,
+          "tps": 3.3,
+          "cevap": "6"
+        },
+        {
+          "test": "dil_bilgisi",
+          "ttft_sn": 2.64,
+          "toplam_sn": 6.91,
+          "tps": 4.1,
+          "cevap": "Yarın ödevi hocaya ileteceğim; ancak teslimde biraz gecikebilirim."
+        }
+      ]
+    },
+    "Bilge-9B-Talimat (CPU, 4K)": {
+      "yukleme_sn": 12.48,
+      "vram_mb": 2021,
+      "vram_delta_mb": 274,
+      "ort_ttft_sn": 1.87,
+      "ort_tps": 1.5,
+      "testler": [
+        {
+          "test": "kisa_selam",
+          "ttft_sn": 0.91,
+          "toplam_sn": 63.83,
+          "tps": 1.4,
+          "cevap": "Merhaba! Ben Bilge-9B-Talimat, TÜBİTAK BİLGEM tarafından yayınlanan Bilge-9B modelinden, kullanıcılarla sohbet için ince ayarlanan, Türkçe ve İngilizce konuşabilen bir yapay zekâ asistanıyım. Sorularınızı yanıtlayabilir, metin yazıp düzenleyebilir, özetleme, ç"
+        },
+        {
+          "test": "rag_turkce",
+          "ttft_sn": 1.29,
+          "toplam_sn": 67.31,
+          "tps": 1.7,
+          "cevap": "Stajda maaş alıp almayacağın, staj yaptığın kurumun 3308 sayılı kanun kapsamında olup olmadığına ve staj türüne göre değişir. Kanun kapsamında işletmede mesleki eğitim gören öğrencilere en az asgari ücretin yüzde 30'u oranında ücret ödenir. Ancak her staj bu k"
+        },
+        {
+          "test": "mantik",
+          "ttft_sn": 1.19,
+          "toplam_sn": 2.09,
+          "tps": 1.1,
+          "cevap": "6"
+        },
+        {
+          "test": "dil_bilgisi",
+          "ttft_sn": 4.1,
+          "toplam_sn": 13.04,
+          "tps": 1.9,
+          "cevap": "Yarın ödevi hocaya ileteceğim; ancak teslimde gecikme yaşanabilir."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistan</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-durum="hazir">
+  <div class="zemin" aria-hidden="true"></div>
+
+  <header class="ust">
+    <div class="marka">
+      <span class="marka-nokta" aria-hidden="true"></span>
+      <h1 id="asistanAdi">Asistan</h1>
+    </div>
+    <nav class="ust-butonlar">
+      <button class="ikon-btn" id="sesBtn" title="Cevapları sesli oku (aç/kapat)" aria-pressed="true">
+        <svg class="ses-acik" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none"/></svg>
+        <svg class="ses-kapali" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9.5l5 5M22 9.5l-5 5" fill="none"/></svg>
+      </button>
+      <button class="ikon-btn" id="kayitBtn" title="Kayıt dosyasını aç (tüm soru ve cevaplar)">
+        <svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 9h3" fill="none"/></svg>
+      </button>
+      <button class="ikon-btn" id="benchBtn" title="Benchmark sonuçları ve en iyi seçenek">
+        <svg viewBox="0 0 24 24"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4" fill="none"/></svg>
+      </button>
+      <button class="ikon-btn" id="dokumBtn" title="Konuşma dökümü">
+        <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none"/><path d="M8 9h8M8 12.5h5" fill="none"/></svg>
+      </button>
+      <button class="ikon-btn" id="ayarBtn" title="Ayarlar">
+        <svg viewBox="0 0 24 24"><path fill="none" d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3" fill="none"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main class="sahne">
+    <div class="kure-alani">
+      <canvas id="kure" title="Konuşurken tıklarsan susar"></canvas>
+    </div>
+
+    <div class="durum-satiri">
+      <span id="durumYazi">Hazır</span>
+    </div>
+
+    <section class="altyazi" id="altyazi" aria-live="polite">
+      <p class="altyazi-sen" id="altyaziSen"></p>
+      <p class="altyazi-asistan" id="altyaziAsistan"></p>
+    </section>
+
+    <div class="kontrol">
+      <button id="anaBtn" class="ana-btn">
+        <span class="ana-ikon" aria-hidden="true">
+          <svg class="ikon-mik" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none"/></svg>
+          <svg class="ikon-dur" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
+        </span>
+        <span id="anaBtnYazi">Sohbeti başlat</span>
+      </button>
+      <p class="ipucu" id="ipucu">Başlattıktan sonra konuşman yeterli. Sustuğunda cevap verir.</p>
+      <form id="yaziForm" class="yazi-form" autocomplete="off">
+        <input id="yaziGirdi" type="text" maxlength="2000" placeholder="Ya da buraya yaz…" aria-label="Mesaj yaz">
+        <button type="submit" class="gonder-btn" title="Gönder" aria-label="Gönder">
+          <svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none"/></svg>
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="bilesenler" id="bilesenler">
+    <button class="cip" data-ad="whisper"><i></i><span>Ses tanıma</span></button>
+    <button class="cip" data-ad="ollama"><i></i><span>Dil modeli</span></button>
+    <button class="cip" data-ad="piper"><i></i><span>Ses</span></button>
+    <button class="cip" data-ad="mikrofon"><i></i><span>Mikrofon</span></button>
+    <button class="cip" data-ad="bilgi"><i></i><span>Bilgi</span></button>
+  </footer>
+
+  <!-- Döküm paneli -->
+  <aside class="panel" id="dokumPanel" aria-hidden="true">
+    <div class="panel-baslik">
+      <h2>Konuşma dökümü</h2>
+      <button class="ikon-btn kucuk" data-kapat="dokumPanel" title="Kapat">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none"/></svg>
+      </button>
+    </div>
+    <div class="dokum" id="dokum">
+      <p class="bos" id="dokumBos">Henüz konuşma yok. Sohbeti başlat ve konuşmaya başla.</p>
+    </div>
+    <div class="panel-alt">
+      <button class="ikincil-btn" id="kayitBtn2">Kayıt dosyasını aç</button>
+    </div>
+  </aside>
+
+  <!-- Ayarlar -->
+  <div class="perde" id="ayarPerde" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="ayarBaslik">
+      <div class="panel-baslik">
+        <h2 id="ayarBaslik">Ayarlar</h2>
+        <button class="ikon-btn kucuk" data-kapat="ayarPerde" title="Kapat">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none"/></svg>
+        </button>
+      </div>
+      <form id="ayarForm" class="ayar-form">
+        <fieldset>
+          <legend>Kimlik</legend>
+          <label>Asistanın adı<input name="asistan_adi" type="text" maxlength="40"></label>
+          <label>Senin adın<input name="kullanici_adi" type="text" maxlength="40" placeholder="(boş bırakabilirsin)"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Dinleme</legend>
+          <label>Mikrofon<select name="mikrofon"></select></label>
+          <label class="kaydirma">
+            <span>Konuşman bitti sayılacak sessizlik <b id="sessizlikDeger"></b></span>
+            <input name="sessizlik_sn" type="range" min="0.5" max="2.5" step="0.1">
+            <small>Cümle arasında duraklayınca sözün kesiliyorsa artır.</small>
+          </label>
+          <label class="kaydirma">
+            <span>Algılama eşiği <b id="esikDeger"></b></span>
+            <input name="vad_esik" type="range" min="0.25" max="0.85" step="0.05">
+            <small>Düşük: fısıltıyı da duyar. Yüksek: gürültülü ortamda daha seçici.</small>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Cevap</legend>
+          <label class="anahtar"><input name="sesli_cevap" type="checkbox"><span>Cevapları sesli oku</span></label>
+          <label>Ses motoru
+            <select name="tts_motoru">
+              <option value="piper">Piper: bu bilgisayarda, internetsiz</option>
+              <option value="ema">EMA Lightning: daha doğal Türkçe, bu bilgisayarda (ONNX)</option>
+              <option value="evren">EVREN voxcpm2: daha doğal, internet ve API anahtarı gerekir</option>
+            </select>
+          </label>
+          <div class="evren-alani" id="evrenAlani" hidden>
+            <label>EVREN sesi
+              <select name="evren_ses">
+                <option value="deniz">Deniz</option>
+                <option value="ece">Ece</option>
+                <option value="emre">Emre</option>
+                <option value="kaan">Kaan</option>
+              </select>
+            </label>
+            <label>EVREN API anahtarı
+              <input name="evren_anahtar" type="password" autocomplete="off" spellcheck="false" placeholder="evren_llm_...">
+              <small id="evrenAnahtarNot"></small>
+            </label>
+            <button type="button" class="ikincil-btn" id="evrenAnahtarSil" hidden>Kayıtlı anahtarı sil</button>
+            <button type="button" class="ikincil-btn" id="evrenSartBtn">EVREN kullanım şartlarını göster</button>
+            <small>Bu seçenekte asistanın cevap metinleri seslendirilmek için EVREN sunucusuna gönderilir. Senin sesin ve soruların gönderilmez. İnternet yoksa ya da bir sorun çıkarsa Piper sesiyle devam eder.</small>
+          </div>
+          <label>Hoparlör<select name="hoparlor"></select></label>
+          <label class="kaydirma">
+            <span>Konuşma hızı <b id="hizDeger"></b></span>
+            <input name="konusma_hizi" type="range" min="0.7" max="1.4" step="0.05">
+          </label>
+          <label>Cevap uzunluğu
+            <select name="cevap_uzunlugu">
+              <option value="kisa">Kısa (1-2 cümle)</option>
+              <option value="normal">Gerektiği kadar</option>
+            </select>
+          </label>
+          <button type="button" class="ikincil-btn" id="sesTestBtn">Sesi dene</button>
+        </fieldset>
+
+        <fieldset>
+          <legend>Modeller</legend>
+          <div class="preset-bar">
+            <button type="button" class="birincil-btn" id="presetEnIyiBtn">En iyi seçeneği uygula</button>
+            <button type="button" class="ikincil-btn" id="presetTubitakBtn">Tam TÜBİTAK (Bilge)</button>
+          </div>
+          <small class="preset-aciklama">En iyi seçenek: Qwen3.5-4B (GPU 8K) + Bilge-embedding-1B + Türkçe STT 66M + Piper</small>
+          <label>Sohbet motoru
+            <select name="llm_motor">
+              <option value="llamacpp">llama.cpp: yerel, hızlı (önerilen)</option>
+              <option value="ollama">Ollama: eski motor</option>
+            </select>
+          </label>
+          <label>Yerel dil modeli (GGUF)
+            <select name="llm_secili">
+              <option value="Qwen3.5-4B-Q4_K_M.gguf">Qwen3.5-4B Q4_K_M (hızlı, 6 GB VRAM dostu)</option>
+              <option value="Bilge-9B-Talimat-IQ4_XS.gguf">Bilge-9B-Talimat IQ4_XS (TÜBİTAK Bilge tabanlı)</option>
+            </select>
+          </label>
+          <label id="ollamaModelAlani">Dil modeli (Ollama)
+            <input name="llm_model" type="text" list="modelListesi" spellcheck="false">
+            <datalist id="modelListesi"></datalist>
+          </label>
+          <p class="bilgi-durum" id="llmNot">…</p>
+          <label>Sohbet bağlamı
+            <select name="llm_baglam">
+              <option value="4096">Kısa (4K): en az bellek</option>
+              <option value="8192">Normal (8K): 10 turluk konuşma sığar</option>
+              <option value="16384">Uzun (16K): daha çok bellek ister</option>
+            </select>
+          </label>
+          <label>Bağlam belleği (KV) tipi
+            <select name="llm_kv_tipi">
+              <option value="q8_0">Sıkıştırılmış (q8_0): az bellek, fark edilmez</option>
+              <option value="fp16">Tam duyarlık (fp16): en doğru, iki kat bellek</option>
+            </select>
+          </label>
+          <label>Ses tanıma motoru
+            <select name="stt_motor">
+              <option value="whisper">Whisper: çok doğru, büyük model</option>
+              <option value="turkish-stt-66m">Türkçe STT 66M: çok hızlı, küçük model</option>
+            </select>
+          </label>
+          <label>Ses tanıma modeli (Whisper)
+            <select name="whisper_model">
+              <option value="small">Hızlı (small): en çabuk cevap, biraz daha sık yanlış duyar</option>
+              <option value="medium">Dengeli (medium)</option>
+              <option value="large-v3-turbo">En doğru (large-v3-turbo): işlemcide en yavaş</option>
+            </select>
+            <small id="whisperNot"></small>
+          </label>
+          <label>Ses tanıma nerede çalışsın
+            <select name="whisper_cihaz">
+              <option value="otomatik">Otomatik (plana göre)</option>
+              <option value="gpu">Ekran kartı (NVIDIA)</option>
+              <option value="cpu">İşlemci (ekran kartı belleği boş kalır)</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Bilgi bankası</legend>
+          <label class="anahtar"><input name="bilgi_kullan" type="checkbox"><span>Sorulara bilgi klasöründeki soru-cevaplara bakarak cevap ver</span></label>
+          <label>Anlam araması modeli
+            <select name="bilgi_modeli">
+              <option value="embeddinggemma">embeddinggemma (Ollama üzerinden)</option>
+              <option value="harrier-oss-v1-0.6b">Harrier 0.6B: yerel ONNX, Ollama gerekmez</option>
+              <option value="bilge-embedding-1b">Bilge-embedding-1B: TÜBİTAK yerli Türkçe GGUF</option>
+            </select>
+          </label>
+          <p class="bilgi-durum" id="bilgiDurum">…</p>
+          <div class="dugme-sira">
+            <button type="button" class="ikincil-btn" id="bilgiKlasorBtn">Bilgi klasörünü aç</button>
+            <button type="button" class="ikincil-btn" id="bilgiYenileBtn">Yeniden oku</button>
+          </div>
+          <small>Klasördeki .txt dosyalarında her madde "S:" ile başlayan bir soru ve "C:" ile başlayan bir cevaptır. Dosya ekleyip düzenleyebilirsin; değişiklikler bir sonraki soruda kendiliğinden okunur. Konuşma dökümünde her cevabın hangi maddelere bakılarak verildiği görünür.</small>
+        </fieldset>
+
+        <fieldset>
+          <legend>Donanım ve bellek planı</legend>
+          <div class="plan-kart" id="planKart">
+            <p class="plan-bos">Plan hesaplanıyor…</p>
+          </div>
+          <div class="dugme-sira">
+            <button type="button" class="ikincil-btn" id="planYenileBtn">Yeniden hesapla</button>
+          </div>
+          <small>Asistan ekran kartı belleğini ölçer: önce dil modeli ve 10 turluk konuşma bağlamı için yer ayırır, kalanı en çok yavaşlatan bileşene verir. Sığmayan bileşenler işlemcide çalışır.</small>
+        </fieldset>
+
+        <fieldset>
+          <legend>Hafıza</legend>
+          <ul class="hafiza" id="hafizaListe"></ul>
+          <small>"Bunu aklında tut" dediğin bilgiler burada durur. × ile silebilirsin.</small>
+        </fieldset>
+
+        <div class="modal-alt">
+          <button type="button" class="ikincil-btn" data-kapat="ayarPerde">Vazgeç</button>
+          <button type="submit" class="birincil-btn">Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Benchmark paneli -->
+  <div class="perde" id="benchPerde" aria-hidden="true">
+    <div class="modal bench-modal" role="dialog" aria-labelledby="benchBaslik">
+      <div class="panel-baslik">
+        <h2 id="benchBaslik">Benchmark ve En İyi Kombinasyon</h2>
+        <button class="ikon-btn kucuk" data-kapat="benchPerde" title="Kapat">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none"/></svg>
+        </button>
+      </div>
+      <div class="bench-govde" id="benchGovde">
+        <p class="plan-bos">Benchmark verileri yükleniyor…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EVREN kullanım şartları -->
+  <div class="perde" id="sartPerde" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="sartBaslik">
+      <div class="panel-baslik">
+        <h2 id="sartBaslik">EVREN kullanım şartları</h2>
+        <button class="ikon-btn kucuk" data-kapat="sartPerde" title="Kapat">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none"/></svg>
+        </button>
+      </div>
+      <div class="sart-govde">
+        <p class="sart-not">EVREN sesini kullanabilmek için EVREN'in kullanım şartlarını onaylaman gerekiyor. Metni okuyup karar ver. Onaylamazsan asistan Piper sesiyle çalışmaya devam eder.</p>
+        <pre class="sart-metin" id="sartMetin">Yükleniyor…</pre>
+      </div>
+      <div class="sart-alt">
+        <span class="sart-surum" id="sartSurum"></span>
+        <button type="button" class="ikincil-btn" data-kapat="sartPerde">Vazgeç</button>
+        <button type="button" class="birincil-btn" id="sartKabulBtn" disabled>Okudum, kabul ediyorum</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bildirimler" id="bildirimler" aria-live="assertive"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

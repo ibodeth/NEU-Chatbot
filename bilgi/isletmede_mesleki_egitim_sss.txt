@@ -1,0 +1,114 @@
+# Asistanın bilgi bankası dosyası.
+# Biçim: her madde "S:" ile başlayan bir soru ve "C:" ile başlayan bir cevaptan oluşur.
+# Başlıktaki KAYNAK, KONU ve YÖNLENDİRME satırları isteğe bağlıdır; YÖNLENDİRME, cevabı dosyada
+# olmayan sorularda asistanın kullanıcıyı nereye yönlendireceğidir.
+# Maddeler arasında bir boş satır bırakın. "#" ile başlayan satırlar açıklamadır, okunmaz.
+# Bu klasöre aynı biçimde başka .txt dosyaları da ekleyebilirsiniz; uygulama değişikliği kendisi fark eder.
+#
+# Maddeler 1-31, broşürdeki numaralarla aynı sıradadır. 32 ve 33 broşürün 1. ve 7. sayfalarındaki
+# kutulardan alınmıştır (soru cümleleri bu iki madde için sonradan yazılmıştır).
+
+KAYNAK: NEÜ KOSB MYO, İşletmede Mesleki Eğitim - Öğrenciler İçin Sıkça Sorulan Sorular broşürü (13.05.2026 tarih ve 2026/05-16 sayılı Senato kararıyla kabul edilen yönerge esas alınarak hazırlanmıştır)
+KONU: Necmettin Erbakan Üniversitesi Konya Organize Sanayi Bölgesi Meslek Yüksekokulu öğrencileri için işletmede mesleki eğitim (iş yeri eğitimi, staj)
+YÖNLENDİRME: öğrencinin bölümündeki İş Yeri Eğitimi Komisyonu ya da Meslek Yüksekokulu
+
+S: İşletmede mesleki eğitim nedir?
+C: Öğrencilerin eğitimleri sırasında kazandıkları bilgi, beceri ve yetkinlikleri gerçek iş ortamında geliştirmelerini sağlayan, müfredatta yer alan uygulamalı eğitim faaliyetidir.
+
+S: İş yeri eğitimi hangi öğrenciler için zorunludur?
+C: Kayıtlı olduğu programın müfredatında iş yeri eğitimi dersi bulunan öğrenciler, mezun olabilmek için bu eğitimi başarıyla tamamlamak zorundadır.
+
+S: Alttan dersim varsa iş yeri eğitimi alabilir miyim?
+C: Alttan devam zorunluluğu bulunan dersin iş yeri eğitimi günleriyle çakışmaması hâlinde iş yeri eğitimi alınabilir. Ders ile iş yeri eğitimi günleri çakışıyorsa alınamaz.
+
+S: Mezuniyet için yalnızca iş yeri eğitimi dersim kaldıysa ne olur?
+C: İlgili Bölüm İş Yeri Eğitimi Komisyonunun kararıyla iş yeri eğitimi güz, bahar veya yaz döneminde yapılabilir.
+
+S: İş yeri eğitimi kaç hafta sürer?
+C: İş yeri eğitimi, öğrencinin bağlı olduğu müfredata göre en az 14, en fazla 16 hafta süreyle uygulanır.
+
+S: İş yeri öğrenciye iş sağlığı ve güvenliği eğitimi vermek zorunda mıdır?
+C: Evet. İş yeri, öğrenciye iş sağlığı ve güvenliği eğitimi vermekle yükümlüdür.
+
+S: Gece vardiyasında iş yeri eğitimi yapılabilir mi?
+C: Hayır. Öğrenciler gece vardiyası çalışmalarına katılamaz.
+
+S: İş yeri eğitimine devam etmek zorunlu mudur?
+C: Evet. Öğrencilerin iş yeri eğitimine düzenli ve aralıksız devam etmeleri zorunludur.
+
+S: İş yeri eğitiminde devamsızlık sınırı nedir?
+C: Devam zorunluluğu iş günlerinin yüzde 80'idir. Yüzde 20'ye kadar olan devamsızlık, yalnızca geçerli bir mazeret bulunması ve iş yeri yetkilisi ile denetçi öğretim elemanının bilgisi ve izni kapsamında değerlendirilebilir.
+
+S: İş yeri eğitiminde izin kullanabilir miyim?
+C: Zorunlu bir durum olmadıkça izin kullanılamaz. İzin alınması gerektiğinde iş yerinden mümkünse bir gün önceden izin alınmalıdır.
+
+S: Hastalandığımda iş yerine gitmeyebilir miyim?
+C: Hastalık nedeniyle yapılacak devamsızlığın sağlık raporuyla belgelendirilmesi gerekir. Sağlık raporu olmadan hastalık gerekçesiyle devamsızlık yapılamaz.
+
+S: Sağlık raporum iş yeri eğitiminin yüzde 20'sini aşarsa ne olur?
+C: Rapor süresinin yüzde 20'yi aşması hâlinde, yüzde 20'yi aşan süre kadar iş yeri eğitimi uzatılmalıdır. Eksik süre tamamlanmazsa öğrenci başarısız sayılır.
+
+S: Üst üste üç gün izinsiz olarak iş yerine gitmezsem ne olur?
+C: İzinsiz ve mazeretsiz olarak üst üste üç gün devamsızlık yapan öğrencinin iş yeri eğitimine ilgili komisyon kararıyla son verilir. Ayrıca disiplin hükümleri uygulanabilir.
+
+S: Denetim sırasında iş yerinde bulunmazsam ne olur?
+C: Mazeretsiz olarak iş yerinde bulunmadığı tespit edilen öğrenci hakkında tutanak düzenlenir. Öğrenci, komisyon kararıyla başarısız sayılabilir.
+
+S: İş yeri eğitimine kendi kararımla ara verebilir miyim?
+C: Hayır. İlgili komisyona bilgi verilmeden ve onay alınmadan iş yeri eğitimine ara verilemez.
+
+S: İş yeri eğitimi sırasında iş kazası geçirirsem ne yapılmalıdır?
+C: İş kazası veya meslek hastalığı durumu aynı gün içerisinde Meslek Yüksekokuluna bildirilmelidir. İş yerinin kusurundan kaynaklanan iş kazaları ve meslek hastalıklarından işveren sorumludur.
+
+S: İş yeri eğitimi yapacağım işletmeyi kendim bulabilir miyim?
+C: Evet. Ancak işletmenin ilgili komisyon ve MYO-Sanayi Koordinatörlüğü tarafından uygun bulunması ve onaylanması gerekir.
+
+S: Onay alınmamış bir işletmede iş yeri eğitimi yaparsam ne olur?
+C: Onay alınmadan yapılan iş yeri eğitimi geçersiz sayılır.
+
+S: Bütün derslerimi tamamlasam bile iş yeri eğitimi döneminde kayıt yaptırmalı mıyım?
+C: Evet. Öğrenciler bütün derslerinden başarılı olsalar bile iş yeri eğitimi yapacakları dönem için kayıt yaptırmak ve varsa katkı payı veya öğrenim ücretini ödemek zorundadır.
+
+S: İş yeri eğitimi değerlendirmesinde sınav veya sunum yapılabilir mi?
+C: Evet. Öğrenciden iş yeri eğitimi sonunda yazılı veya sözlü sınava girmesi, sunum yapması, proje hazırlaması ya da yaptığı uygulamaları açıklaması istenebilir.
+
+S: Konya dışında iş yeri eğitimi yapabilir miyim?
+C: İş yeri eğitiminin esas olarak Konya il sınırları içerisinde yapılması gerekir. Ancak MYO İş Yeri Eğitimi ve Staj Kurulunun görüşü ve onayıyla şehir dışında yapılabilir.
+
+S: Devlet memuru olan öğrenciler iş yeri eğitimini çalıştıkları kurumda yapabilir mi?
+C: Çalışılan kurum öğrencinin programına ve iş yeri eğitiminin amaçlarına uygunsa, ilgili kurulun onayıyla eğitim çalışılan kurumda yapılabilir.
+
+S: İş yeri eğitimi sırasında işletmemi değiştirebilir miyim?
+C: Öğrenci kendi kararıyla iş yerini değiştiremez. Değişiklik için geçerli bir mazeretin bulunması ve ilgili danışman, komisyon ve MYO-Sanayi Koordinatörlüğünün onayı gerekir.
+
+S: İşletme kapanır veya faaliyetlerini durdurursa ne olur?
+C: İşletmenin faaliyetlerini durdurması, grev, lokavt, deprem, yangın veya sel gibi zorunlu durumlarda öğrencinin başka bir işletmeye yönlendirilmesi ilgili kurul ve komisyonların kararıyla yapılır.
+
+S: İş yeri eğitimi sırasında sigortam yapılır mı?
+C: Evet. Zorunlu iş yeri eğitimine katılan öğrencilerin iş kazası ve meslek hastalığı sigortası Meslek Yüksekokulu tarafından yaptırılır.
+
+S: İş yeri eğitimi sırasında öğrenciye ücret ödenir mi?
+C: Yönergeye göre işletme, 3308 sayılı Mesleki Eğitim Kanunu kapsamında öğrenciye ücret ödenmesini sağlar. Ücretin miktarı ve ödeme şekli ilgili mevzuat hükümlerine göre belirlenir. Yüksekokul herhangi bir ödeme yapmaz.
+
+S: İş yerinde programımla ilgisi olmayan veya güvenli olmayan işlerde çalıştırılabilir miyim?
+C: Hayır. Öğrencinin programının öğrenme kazanımlarına uygun görevlerde çalıştırılması gerekir. Öğrenci sağlıksız, güvenli olmayan veya programıyla ilgisi bulunmayan işlerde görevlendirilmemelidir.
+
+S: İş yerinde hangi kurallara uymak zorundayım?
+C: Öğrenci; iş yerinin mesai saatlerine, disiplin kurallarına, iş sağlığı ve güvenliği kurallarına ve programına uygun olarak verilen görevlere uymak zorundadır. İş yerindeki araç, makine ve malzemelere kusuruyla zarar veren öğrenci bu zarardan sorumludur.
+
+S: İş yeri eğitimi raporu elle mi yoksa bilgisayarda mı hazırlanmalıdır ve raporda fotoğraf bulunmalı mıdır?
+C: Rapor, öğrencinin tercihine göre elle veya bilgisayar ortamında hazırlanabilir. Elle hazırlanması hâlinde yazının okunaklı ve düzenli olması gerekir. Bilgisayarda hazırlanacak raporlar Times New Roman yazı tipiyle 10 veya 12 punto olarak yazılmalıdır. Rapor yalnızca yazıdan veya yalnızca görsellerden oluşmamalıdır. Yapılan çalışmalar, açıklayıcı metinlerle birlikte uygun fotoğraf, çizim, şema ve benzeri görsellerle desteklenmelidir. Raporun yazılı anlatım ve görsel içerik bakımından yaklaşık %50-%50 oranında dengeli ve birbiriyle uyumlu hazırlanması beklenmektedir. İşletmenin ticari sırlarını içeren veya paylaşılmasına izin verilmeyen fotoğraf ve bilgiler rapora eklenmemelidir.
+
+S: İş yeri eğitimi nasıl değerlendirilir ve başarısız olursam ne olur?
+C: Başarı notu; İş Yeri Eğitimi Raporu yüzde 30, İş Yeri Değerlendirmesi yüzde 40 ve İş Yeri Eğitimi Sonu Sınavı yüzde 30 oranlarıyla hesaplanır. Başarılı olmak için en az 60 puan ve CC harf notu alınması gerekir. Devam şartını sağlamayan veya 60 puanın altında kalan öğrenci iş yeri eğitimini tekrar eder. İş yeri eğitimi için bütünleme veya tek ders sınavı hakkı verilmez. Sonuca, ilan tarihinden itibaren 15 iş günü içinde MYO Müdürlüğüne dilekçeyle itiraz edilebilir.
+
+S: İş yeri eğitiminden başarısız olursam aynı işletmede mi tekrar yaparım?
+C: İş yeri eğitiminin aynı işletmede veya başka bir işletmede tekrar edilmesine, denetçi öğretim elemanının görüşü doğrultusunda Bölüm İş Yeri Eğitimi Komisyonu tarafından karar verilir. Öğrenci, komisyon tarafından belirlenen işletmede iş yeri eğitimini yeniden tamamlamak zorundadır.
+
+# Broşürün 7. sayfasındaki not tablosu ve başarı eşiği kutusu
+S: İş yeri eğitimi notu hangi çalışmalardan oluşur, rapor, iş yeri ve dönem sonu sınavının payı nedir?
+C: Öğrencinin hazırladığı haftalık iş yeri eğitimi raporları %30, iş yerindeki çalışma, devam, mesleki gelişim ve mentor değerlendirmesi %40, dönem sonunda yapılan sunum, sözlü değerlendirme ve sorumlu öğretim elemanının kanaati %30 oranında başarı notuna yansıtılır. Başarı için en az 60 puan ve CC harf notu gerekir. İş yeri eğitiminde bütünleme veya tek ders sınavı hakkı bulunmaz.
+
+# Broşürün 1. sayfasındaki "Önemli" kutusu ve son sayfadaki not
+S: Bu bilgiler hangi yönergeye dayanıyor, tereddüt olursa ne esas alınır, iş yeri eğitiminde onay neden önemlidir?
+C: Bu broşür, 13.05.2026 tarih ve 2026/05-16 sayılı Senato kararıyla kabul edilen yönerge esas alınarak hazırlanmıştır. Tereddüt hâlinde yönerge hükümleri ile yetkili kurul ve komisyon kararları esas alınır. Onay alınmadan yapılan iş yeri eğitimi geçersiz sayılır. Öğrenci, iş yeri eğitimi boyunca ilgili kurul ve komisyon kararlarına uymak zorundadır.

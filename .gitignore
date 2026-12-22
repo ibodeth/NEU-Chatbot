@@ -1,0 +1,42 @@
+# Python / Sanal ortam
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Büyük model ağırlıkları ve ikili dosyalar (GitHub >100 MB kabul etmez; indir.py ile indirilir)
+modeller/
+llamacpp/
+_ema_ref/
+*.gguf
+*.onnx
+*.onnx_data
+*.bin
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+*.part
+*.whl
+
+# Çalışma zamanı verileri, günlükler ve sohbet kayıtları
+kayitlar/
+veri/*.log
+veri/edge_profil/
+veri/hafiza.json
+veri/ayarlar.json
+veri/bilgi_vektorleri.json
+veri/donanim.json
+veri/plan.json
+*.tmp
+
+# Not: benchmark ve ölçüm sonuçları (veri/bilge_benchmark.json, veri/olcum.json)
+# Benchmark sekmesinin kutudan çıktığı gibi çalışması için depoda tutulur.
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
